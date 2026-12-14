@@ -2,7 +2,7 @@
 
 Adds a configurable level select to **Burai Fighter Deluxe** on Game Boy, with options for lives and weapons.
 
-[Download v1.1 — IPS/BPS patches and instructions](https://github.com/wavedout/Burai-Fighter-Deluxe-Level-Select-ROM-Hack/releases/download/v1.0/Burai-Fighter-Deluxe-Level-Select-v1.0.zip)
+[Download v1.1 — IPS/BPS patches and instructions](https://github.com/wavedout/Burai-Fighter-Deluxe-Level-Select-ROM-Hack/releases/download/v1.1/Burai-Fighter-Deluxe-Level-Select-v1.1.zip)
 
 ## Features
 
