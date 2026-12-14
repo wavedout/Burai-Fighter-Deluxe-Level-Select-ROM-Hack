@@ -1,60 +1,70 @@
-Burai Fighter Deluxe: Level Select v1.0
-Game Boy ROM hack by wavedout | September 25, 2026
+BURAI FIGHTER DELUXE - LEVEL SELECT v1.1
+By wavedout
 
-This patch adds LEVEL SELECT to the title screen. NEW GAME follows the
-original start sequence. LEVEL SELECT lets you choose stages 1-5, starting
-lives of 3, 5, 9, or INFINITE, and your starting weapons. Then choose the
-original Eagle, Albatross, Ace, or Ultimate difficulty. The game labels
-this difficulty page SELECT LEVEL.
+Adds a configurable level select to Burai Fighter Deluxe.
 
-CONTROLS
-On LEVEL SELECT, Up/Down chooses STAGE, LIVES, or WEAPONS. Right or A
-advances a value; Left goes back. Start opens difficulty. B returns to
-the previous screen. Returning from difficulty preserves your settings.
-
-WEAPONS AND LIVES
-BASE starts with the original gun. LASER, RING, and MISSILE start the
-selected weapon at maximum power. FULL LASER, FULL RING, and FULL MISSILE
-start all three weapons at maximum power; the named weapon is equipped
-first. These are starting loadouts; normal gameplay rules still apply.
-Lives are total starting lives. The HUD displays spare lives, so 3 starts
-with 2 shown. INFINITE shows 99.
+- Start at any of the five stages.
+- Choose Eagle, Albatross, Ace or Ultimate difficulty.
+- Choose 3, 5, 9, 99 total lives, or Infinite.
+- Start with the basic gun, or Laser, Ring or Missile at Level 1, 2 or 3.
+- Choose ALL MAX to power up all three weapons, with one equipped.
+- Your selected weapon setup returns after death and Continue.
+- Continue restores your selected life count.
 
 PATCHING
-Apply ONE patch to an unmodified Burai Fighter Deluxe (USA, Europe) Game
-Boy ROM using a compatible patcher:
 
-  Burai Fighter Deluxe - Level Select.bps  (recommended)
-  Burai Fighter Deluxe - Level Select.ips  (compatibility)
+Apply ONE included patch to a clean Burai Fighter Deluxe (USA, Europe) ROM.
+Use BPS when possible; it checks the source ROM. IPS is also included.
+Do not patch an already modified ROM or apply both patches. No ROM is included.
 
-BPS verifies the source ROM before patching. Do not apply both patches.
-
-SOURCE ROM
-Name: Burai Fighter Deluxe (USA, Europe)
-Size: 65536 bytes
+Original ROM: 65,536 bytes
 CRC32: 3C86F5DB
-MD5: DD5AA6E85827A3CE6E4B7500E75A3262
-SHA1: 178E18B7E6E65E726B4E06F80D89C55332EA868B
-SHA256: 704C24466E0F92E280073AF3191DAE54B842A8736281C697F8C9D1F35F91B065
+SHA256: 704c24466e0f92e280073af3191dae54b842a8736281c697f8c9d1f35f91b065
 
-PATCHED ROM
-Size: 65536 bytes
-CRC32: 75148C61
-MD5: B22165318D02E98122A47115957E754D
-SHA1: 2E49A2ACAA13D8A5A2E60D45CEB7F550068569F9
-SHA256: 82D7F593F38B285FECBE10A9DCC67A66BB23BBE987548D378BCA6AE649BB594B
+Patched ROM: 131,072 bytes
+CRC32: A80BFAA4
+SHA256: 47c7a03ecfe55e49429072711d6b70fa3a3fd7895f60ebc7eac56af98a424ca3
 
-The download contains patches, not the game ROM. The original game uses passwords,
-not battery-backed saves. VS is its original Game Link Cable mode.
+Start fresh after updating. Save states from older hack versions are unsupported.
 
-CREDITS
-Hack, code, and documentation: wavedout
+CONTROLS
 
-CHANGELOG
-October 1, 2026 maintenance correction: selecting 3 starting lives now
-works correctly on Eagle and Albatross. New Game, passwords, and continues
-retain their original behavior. The v1.0 tag and download filename are
-unchanged so existing download links continue to work.
+Choose LEVEL SELECT on the title screen. Up/Down selects a row; Right or A
+advances its value; Left goes back. Start opens the original difficulty screen.
+B returns to the previous screen. Returning from difficulty keeps your settings.
 
-v1.0 - September 25, 2026
-- Initial public release.
+LIVES
+
+Menu counts include your current life. The HUD shows spare lives, so 3 starts
+with 2 displayed and 99 starts with 98. Infinite displays 99 and does not count
+down. Finite counts still decrease, including the original HGDM password's 99.
+Continue restores the selected life allowance at the current stage/difficulty.
+
+WEAPONS
+
+BASE starts with the basic gun and keeps the original equipment-loss rules.
+Laser, Ring and Missile each offer Level 1, 2 and 3: one, five and ten pickups.
+The original HUD displays A for ten pickups (maximum power).
+
+ALL MAX gives all three weapons ten pickups. EQUIPPED shows the active gun.
+It fires one weapon at a time; collecting another weapon switches to that gun
+and its stored power. ALL MAX does not supply pods or cobalt bombs.
+
+After death or Continue, individual presets restore the originally selected
+gun and level. Other collected weapons follow the original loss/retention rules.
+Upgrades earned for the selected gun return to its chosen starting level.
+ALL MAX restores all three weapons to maximum and equips the original choice.
+Pods and cobalt bombs are not restored by these presets.
+
+Normal New Game and password starts keep their original lives and weapon rules.
+The original VS mode remains available and requires a Game Link connection.
+
+v1.1 UPDATE
+
+Adds explicit weapon levels and ALL MAX, finite 99 lives, and restoration of
+selected lives on Continue and weapon presets after death and Continue.
+Includes fixes for crashes around pause/boss transitions, corrupted scrolling
+map data, collision reads on Game Boy Color/Advance, and the HGDM lives bug.
+
+Source and release notes:
+https://github.com/wavedout/Burai-Fighter-Deluxe-Level-Select-ROM-Hack

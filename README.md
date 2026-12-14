@@ -1,64 +1,64 @@
 # Burai Fighter Deluxe: Level Select
 
-A level select and starting loadout menu for **Burai Fighter Deluxe** on Game Boy. The new **LEVEL SELECT** choice appears on the title screen alongside **NEW GAME**, **PASSWORD**, and **VS**. NEW GAME still follows the original start sequence.
+Adds a configurable level select to **Burai Fighter Deluxe** on Game Boy, with options for lives and weapons.
 
-**[Download the v1.0 IPS/BPS patches and instructions](https://github.com/wavedout/Burai-Fighter-Deluxe-Level-Select-ROM-Hack/releases/download/v1.0/Burai-Fighter-Deluxe-Level-Select-v1.0.zip)**
+[Download v1.1 — IPS/BPS patches and instructions](https://github.com/wavedout/Burai-Fighter-Deluxe-Level-Select-ROM-Hack/releases/download/v1.0/Burai-Fighter-Deluxe-Level-Select-v1.0.zip)
 
 ## Features
 
 - Start at any of the five stages.
-- Set your starting lives to **3**, **5**, **9**, or **INFINITE**.
-- Start with the base gun; select **LASER**, **RING**, or **MISSILE**; or choose a **FULL** loadout with all three weapons powered up and one equipped at the start.
-- Choose from the game's original **Eagle**, **Albatross**, **Ace**, and **Ultimate** difficulties after setting your options. The original game calls this difficulty screen **SELECT LEVEL**.
-- Return with B from either the settings or difficulty screen. The password screen returns to the title with B when its entry is empty.
+- Choose Eagle, Albatross, Ace or Ultimate difficulty.
+- Choose 3, 5, 9, 99 total lives, or Infinite.
+- Start with the basic gun, or Laser, Ring or Missile at Level 1, 2 or 3.
+- Choose ALL MAX for all three weapons at maximum power, with one equipped.
+- Your selected weapon setup returns after death and Continue.
+- Continue restores your selected life count.
 
-The original password system is still available. Burai Fighter Deluxe does not use battery-backed saves. VS remains the original Game Link Cable mode.
+The title menu keeps NEW GAME, PASSWORD and VS alongside LEVEL SELECT. Normal New Game and password starts keep their original lives and weapon rules. VS remains the original Game Link Cable mode.
 
 ## How to play
 
-Select **LEVEL SELECT** from the title screen. On its settings page, use Up/Down to choose **STAGE**, **LIVES**, or **WEAPONS**. Press Right or A for the next value, or Left for the previous value. Press Start to open the difficulty screen, then choose a difficulty to play. B returns to the preceding screen; your settings remain selected if you go back from difficulty.
+Choose LEVEL SELECT. Up/Down selects STAGE, LIVES or WEAPONS; Right or A advances the value; Left goes back. Start opens the original difficulty screen, called SELECT LEVEL in the game. B returns to the previous screen. Returning from difficulty preserves your settings.
 
-Weapon options cycle through **BASE**, **LASER**, **RING**, **MISSILE**, **FULL LASER**, **FULL RING**, and **FULL MISSILE**. Choosing LASER, RING, or MISSILE starts that weapon at maximum power. The FULL options start all three weapons at maximum power; the second line indicates which one is equipped first. These are starting loadouts: the game's normal weapon changes and death rules apply after play begins.
+Lives are total lives, including the player on screen. The HUD shows spare lives: choosing 3 starts with 2 displayed; choosing 99 starts with 98. Infinite displays 99 and does not decrease. Continue restores the selected allowance and keeps your current stage and difficulty.
 
-Lives are **total** starting lives; the in-game display counts spare lives. For example, choosing 3 starts with 2 shown in the HUD. INFINITE displays 99.
+Laser, Ring and Missile each have three levels, corresponding to one, five and ten pickups. The HUD shows A at maximum power. ALL MAX supplies all three weapons at maximum; EQUIPPED identifies the active gun. You fire one weapon at a time. Collecting another weapon switches to it while keeping the other weapons' stored progress.
 
-## Download
-
-[Download the v1.0 release ZIP](https://github.com/wavedout/Burai-Fighter-Deluxe-Level-Select-ROM-Hack/releases/download/v1.0/Burai-Fighter-Deluxe-Level-Select-v1.0.zip). It contains both IPS and BPS patches plus instructions.
+After death and Continue, an individual preset restores the originally chosen gun and level. Other weapons keep the original loss/retention rules. Any upgrades earned for the selected gun return to its chosen starting level. ALL MAX restores all three weapons to maximum and equips the originally selected gun. These presets do not restore pods or cobalt bombs. BASE keeps the original equipment-loss rules.
 
 ## Apply the patch
 
-Apply **one** patch to an **unmodified Burai Fighter Deluxe (USA, Europe)** Game Boy ROM with a compatible patcher. Use `Burai Fighter Deluxe - Level Select.bps` when possible; BPS verifies the source ROM before patching. `Burai Fighter Deluxe - Level Select.ips` is included for broader compatibility. Do not apply both patches. Keep a copy of your original ROM. The download contains patches, not the game.
+Apply **one** included patch to an unmodified **Burai Fighter Deluxe (USA, Europe)** ROM. BPS checks the source ROM and is recommended; IPS is also included. Do not apply both patches or patch an older hack. The download contains patches and instructions, not the game.
 
-| ROM | Size | CRC32 | MD5 | SHA-1 | SHA-256 |
-| --- | ---: | --- | --- | --- | --- |
-| Original | 65,536 bytes | `3C86F5DB` | `DD5AA6E85827A3CE6E4B7500E75A3262` | `178E18B7E6E65E726B4E06F80D89C55332EA868B` | `704C24466E0F92E280073AF3191DAE54B842A8736281C697F8C9D1F35F91B065` |
-| Patched | 65,536 bytes | `75148C61` | `B22165318D02E98122A47115957E754D` | `2E49A2ACAA13D8A5A2E60D45CEB7F550068569F9` | `82D7F593F38B285FECBE10A9DCC67A66BB23BBE987548D378BCA6AE649BB594B` |
+| ROM | Size | CRC32 | SHA-256 |
+| --- | ---: | --- | --- |
+| Original | 65,536 bytes | `3C86F5DB` | `704c24466e0f92e280073af3191dae54b842a8736281c697f8c9d1f35f91b065` |
+| v1.1 | 131,072 bytes | `A80BFAA4` | `47c7a03ecfe55e49429072711d6b70fa3a3fd7895f60ebc7eac56af98a424ca3` |
 
-A different ROM revision will not work with the BPS patch and may not work with the IPS patch.
+Start fresh after updating. Save states from earlier hack versions are unsupported. Original passwords remain supported; HGDM grants finite lives again.
 
 ## Screenshots
 
 | Title menu | Level Select settings | Difficulty | Gameplay |
 | --- | --- | --- | --- |
-| ![Title menu with Level Select](screenshots/01-title-menu.png) | ![Stage, lives and weapons settings](screenshots/02-level-select.png) | ![Original difficulty selection](screenshots/03-difficulty.png) | ![Gameplay and HUD](screenshots/04-gameplay.png) |
+| ![Title menu with Level Select](screenshots/01-title-menu.png) | ![99 lives and Ring Level 1](screenshots/02-level-select.png) | ![Original difficulty selection](screenshots/03-difficulty.png) | ![Gameplay and HUD](screenshots/04-gameplay.png) |
 
 ## Source
 
-`source/build_burai.py` builds the patch from the original ROM with Python 3:
+Build with Python 3:
 
 ```sh
 python3 source/build_burai.py "/path/to/Burai Fighter Deluxe (USA, Europe).gb"
 ```
 
-It checks the source ROM's CRC32 and writes the patched ROM plus IPS and BPS patches to a local `build/` directory. The repository and release archive do not include a ROM.
+The public v1.1 release uses the exact tested v1.0.7 build; the builder retains that internal output filename.
 
-## Release
+The builder checks the source CRC32 and writes the ROM and both patches to a local `build/` directory. No ROM is included in the repository or release archive.
 
-**v1.0 — September 25, 2026.** Initial public release. Created by **wavedout**.
+## v1.1
 
-### October 1, 2026 maintenance correction
+Adds weapon levels, ALL MAX and finite 99 lives. Selected weapons return after death and Continue; Continue restores the selected life count. Includes fixes for pause/boss crashes, scrolling-map corruption, GBC/GBA collision reads and the HGDM lives bug.
 
-Fixed Level Select’s 3-lives choice on Eagle and Albatross. New Game, passwords, and continues retain their original behavior. The `v1.0` release tag and ZIP filename are unchanged to preserve existing download links. Verification hashes above describe the corrected build.
+Verified with complete Eagle campaigns through both New Game and Level Select, including deaths, Game Over and Continue, plus menu, weapon, HUD and VS setup/pause checks. Physical hardware and a live link-cable match were not retested.
 
-The corrected build passed all 560 stage/lives/weapon/difficulty combinations in PyBoy and in Gambatte’s GB and GBC modes, plus password, menu, finite/infinite lives, and assisted progression/ending checks. Physical hardware and link-cable VS were not retested.
+Created by **wavedout**. Initial release: September 25, 2026.
